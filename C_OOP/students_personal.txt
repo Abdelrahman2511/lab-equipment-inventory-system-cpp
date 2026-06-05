@@ -1,0 +1,31 @@
+id_number,name,department,major,year,phone
+TP3001,Alex Johnson,Science,Biology,Freshman,555-3001
+TP3002,Jamie Smith,Engineering,Mechanical Engineering,Sophomore,555-3002
+TP3003,Casey Williams,Arts,English Literature,Junior,555-3003
+TP3004,Taylor Brown,Science,Chemistry,Senior,555-3004
+TP3005,Jordan Miller,Engineering,Computer Science,Freshman,555-3005
+TP3006,Riley Davis,Science,Biochemistry,Sophomore,555-3006
+TP3007,Morgan Wilson,Arts,History,Junior,555-3007
+TP3008,Cameron Moore,Engineering,Electrical Engineering,Senior,555-3008
+TP3009,Avery Taylor,Science,Physics,Freshman,555-3009
+TP3010,Peyton Anderson,Arts,Philosophy,Sophomore,555-3010
+TP3011,Quinn Thomas,Engineering,Civil Engineering,Junior,555-3011
+TP3012,Skyler Jackson,Science,Mathematics,Senior,555-3012
+TP3013,Drew White,Arts,Political Science,Freshman,555-3013
+TP3014,Blake Harris,Engineering,Biomedical Engineering,Sophomore,555-3014
+TP3015,Sage Martin,Science,Environmental Science,Junior,555-3015
+TP3016,Riley Lee,Arts,Psychology,Senior,555-3016
+TP3017,Jordan Garcia,Engineering,Aerospace Engineering,Freshman,555-3017
+TP3018,Avery Martinez,Science,Geology,Sophomore,555-3018
+TP3019,Peyton Robinson,Arts,Sociology,Junior,555-3019
+TP3020,Quinn Clark,Engineering,Materials Science,Senior,555-3020
+TP3021,Skyler Rodriguez,Science,Neuroscience,Freshman,555-3021
+TP3022,Drew Lewis,Arts,Economics,Sophomore,555-3022
+TP3023,Blake Walker,Engineering,Chemical Engineering,Junior,555-3023
+TP3024,Sage Hall,Science,Astronomy,Senior,555-3024
+TP3025,Riley Young,Arts,Anthropology,Freshman,555-3025
+TP3026,Jordan Hernandez,Engineering,Industrial Engineering,Sophomore,555-3026
+TP3027,Avery King,Science,Statistics,Junior,555-3027
+TP3028,Peyton Wright,Arts,Communications,Senior,555-3028
+TP3029,Quinn Lopez,Engineering,Software Engineering,Freshman,555-3029
+TP3030,Skyler Hill,Science,Data Science,Sophomore,555-3030

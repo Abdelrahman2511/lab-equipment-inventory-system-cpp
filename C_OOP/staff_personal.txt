@@ -1,0 +1,13 @@
+id_number,name,department,position,role,phone
+AD1001,John Smith,Administration,Chief Administrator,Admin,555-1001
+AD1002,Emily Johnson,Administration,Systems Admin,Admin,555-1002
+AD1003,Michael Brown,Administration,Records Manager,Admin,555-1003
+AD1004,Sarah Davis,Administration,Facilities Coordinator,Admin,555-1004
+AD1005,David Wilson,Administration,IT Director,Admin,555-1005
+DH4001,Robert Taylor,Computer Science,Department Chair,Dept Head,555-4001
+DH4002,Jennifer Martinez,Engineering,Department Chair,Dept Head,555-4002
+LT2001,Christopher Adams,Computer Lab,Senior Lab Technician,Technician,555-2001
+LT2002,Amanda Scott,Engineering Lab,Equipment Specialist,Technician,555-2002
+LT2003,Matthew Green,Science Lab,Chemistry Technician,Technician,555-2003
+LT2004,Jessica Baker,Research Lab,Microscopy Specialist,Technician,555-2004
+LT2005,Daniel Carter,IT Department,Network Technician,Technician,555-2005

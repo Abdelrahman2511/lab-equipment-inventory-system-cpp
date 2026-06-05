@@ -1,0 +1,55 @@
+equipment_id,name,model,category,condition,status,current_holder,location
+MC001,Compound Microscope,Nikon E200,Microscopes,Excellent,borrowed,TP3001,Lab-B-Bench3
+MC002,Stereo Microscope,Leica S9E,Microscopes,Good,available,-,Lab-B-Cabinet2
+MC003,Inverted Microscope,Olympus CKX53,Microscopes,Good,borrowed,TP3004,Lab-B-Bench1
+SC004,Analytical Scale,Ohaus AX224,Scales,Poor,available,-,Lab-A-Cabinet1
+SC005,Precision Balance,Mettler Toledo ME204,Scales,Good,borrowed,TP3010,Lab-A-Safe
+SC006,Portable Scale,Adam Equipment CBK,Scales,Fair,available,-,Lab-A-Cart1
+TT007,Test Tube Set 50pc,Pyrex 9820,Test-Tubes,New,available,-,Lab-C-Shelf2
+TT008,Test Tube Rack,Corning 2005,Test-Tubes,Good,available,-,Lab-C-Cart1
+TT009,Micropipette Set,Eppendorf 3120,Test-Tubes,Poor,borrowed,TP3015,Lab-C-Bench2
+CF004,Micro Centrifuge,Eppendorf 5415,Centrifuges,Good,borrowed,TP3005,Lab-D-Unit1
+CF010,Micro Centrifuge,Eppendorf 5430,Centrifuges,Good,available,-,Lab-D-Unit1
+CF011,Refrigerated Centrifuge,Beckman Coulter,Centrifuges,Good,borrowed,TP3022,Lab-D-Unit2
+CF012,Benchtop Centrifuge,Thermo Scientific,Centrifuges,Fair,available,-,Lab-D-Shelf1
+SP013,UV-Vis Spectrometer,Shimadzu 1800,Spectrometers,Excellent,available,-,Lab-E-Bench2
+SP014,FTIR Spectrometer,Thermo Nicolet,Spectrometers,Good,borrowed,TP3025,Lab-E-Locker
+SP015,Atomic Absorption,PerkinElmer,Spectrometers,Good,on hold,-,Lab-E-Cabinet1
+HP016,Magnetic Hotplate,Corning PC-420,Hotplates,Poor,available,-,Lab-C-Shelf1
+HP017,Stirring Hotplate,IKA RH,Hotplates,Good,borrowed,TP3007,Lab-C-Closet
+HP018,Digital Hotplate,VWR 97042,Hotplates,New,available,-,Lab-C-Bench1
+SG007,Lab Goggles,3M 2900,Safety Gear,Good,on hold,TP3012,Lab-F-Hook4
+SG019,Lab Goggles,3M 2900,Safety Gear,Good,available,-,Lab-F-Hook4
+SG020,Face Shield,Kimberly-Clark,Safety Gear,New,borrowed,TP3013,Lab-F-Bin1
+SG021,Lab Coat,DuPont Tyvek,Safety Gear,Good,available,-,Lab-F-Cabinet2
+GL022,Beaker Set 7pc,Kimax 14000,Glassware,New,available,-,Lab-A-Cabinet2
+GL023,Erlenmeyer Flasks,PYREX 4980,Glassware,Good,borrowed,TP3018,Lab-A-Shelf3
+GL024,Graduated Cylinders,Kimble 37050,Glassware,Excellent,available,-,Lab-A-Drawer1
+MD009,Digital Caliper,Mitutoyo 500-196,Measuring Devices,Excellent,available,-,Lab-G-Drawer3
+MD025,Digital Caliper,Mitutoyo 500-196,Measuring Devices,Excellent,on hold,-,Lab-G-Drawer3
+MD026,Digital Thermometer,Fluke 51II,Measuring Devices,Good,borrowed,TP3029,Lab-G-Case2
+MD027,PH Meter,Hanna HI98107,Measuring Devices,Fair,available,-,Lab-G-Shelf1
+RB050,Robotics Kit,VEX V5,Kits,New,borrowed,TP3027,Lab-H-Fridge1
+KT028,DNA Extraction Kit,Qiagen DNeasy,Kits,New,available,-,Lab-H-Fridge1
+KT029,Electrophoresis Kit,Bio-Rad 1645050,Kits,Good,borrowed,TP3003,Lab-H-Cabinet4
+KT030,Chemistry Molecule Kit,Molymod MKO-127,Kits,New,available,-,Lab-H-Shelf2
+MC031,Phase Contrast Microscope,Nikon Eclipse,Microscopes,Excellent,available,-,Lab-B-Cabinet3
+SC032,Micro Balance,Sartorius MSE6.6S,Scales,Poor,borrowed,TP3011,Lab-A-Safe2
+TT033,PCR Tubes,Axygen PCR-02-C,Test-Tubes,New,available,-,Lab-C-Fridge1
+CF034,High-Speed Centrifuge,Sorvall ST 16,Centrifuges,Good,available,-,Lab-D-Unit3
+SP035,Mass Spectrometer,Agilent 5977,Spectrometers,Excellent,borrowed,TP3020,Lab-E-Bench3
+HP036,Heating Mantle,Glas-Col 04200,Hotplates,Fair,available,-,Lab-C-Shelf3
+SG037,Chemical Gloves,Ansell 92-600,Safety Gear,Good,available,-,Lab-F-Bin2
+GL038,Volumetric Flasks,Kimble 37030,Glassware,Excellent,borrowed,TP3009,Lab-A-Drawer2
+MD039,Digital Micrometer,Mitutoyo 293-340,Measuring Devices,Good,available,-,Lab-G-Drawer4
+KT040,Soil Testing Kit,LaMotte 5860,Kits,New,borrowed,TP3017,Lab-H-Cabinet5
+MC041,Polarizing Microscope,Leica DM750P,Microscopes,Good,available,-,Lab-B-Cabinet4
+SC042,Moisture Analyzer,Ohaus MB45,Scales,Excellent,borrowed,TP3024,Lab-A-Cart2
+TT043,Culture Tubes,Falcon 352054,Test-Tubes,New,available,-,Lab-C-Shelf3
+CF044,Ultracentrifuge,Beckman Optima,Centrifuges,Good,available,-,Lab-D-Unit4
+SP045,Fluorescence Spectrometer,Hitachi F7000,Spectrometers,Excellent,borrowed,TP3006,Lab-E-Cabinet2
+HP046,Oven Hotplate,Corning 6795,Hotplates,Fair,available,-,Lab-C-Closet2
+SG047,Safety Shoes,Dr. Martens 2976,Safety Gear,New,available,-,Lab-F-Cabinet3
+GL048,Separatory Funnels,Kimble 29000,Glassware,Good,borrowed,TP3019,Lab-A-Shelf4
+MD049,Conductivity Meter,YSI Pro30,Measuring Devices,Excellent,available,-,Lab-G-Shelf2
+KT050,Physics Experiment Kit,PASCO ME-6996,Kits,New,borrowed,TP3028,Lab-H-Table3

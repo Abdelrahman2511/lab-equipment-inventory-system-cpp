@@ -1,0 +1,9 @@
+request_id,student_id,equipment_id,category,request_date,status,approved_by,purpose
+R5001,TP3001,MC001,Microscopes,2023-11-14,approved,DH4001,"Cell structure analysis"
+R5002,TP3005,CF004,Centrifuges,2023-11-15,approved,DH4002,"Protein separation"
+R5003,TP3012,SG007,Safety Gear,2023-11-16,approved,DH4001,"Replacement for broken goggles"
+R5004,TP3020,MD025,Measuring Devices,2023-11-17,rejected,DH4001,"Personal project (not approved)"
+R5005,TP3027,RB050,Kits,2023-11-18,approved,DH4002,"Robotics competition prep"
+R5006,TP3014,MC041,Microscopes,2023-11-25,rejected,DH4001,"Tissue sample analysis for biomedical project"
+R5007,TP3021,SP015,Spectrometers,2023-11-26,pending,-,"Neurochemistry research calibration"
+R5008,TP3009,MD025,Measuring Devices,2023-11-27,pending,-,"Physics lab experiment measurements"

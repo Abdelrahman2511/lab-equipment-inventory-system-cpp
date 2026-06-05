@@ -1,0 +1,6 @@
+id_number,username,password
+LT2001,tech1,T3chN!c1@nL@b001
+LT2002,tech2,L@bT3ch$ecure2023
+LT2003,tech3,T3ch!P@ssComplex456
+LT2004,tech4,M1cr0sc0pe@T3ch789
+LT2005,tech5,Gen1u5T3chP@ss!

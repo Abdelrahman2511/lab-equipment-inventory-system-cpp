@@ -1,0 +1,11 @@
+category,total_quantity,available,in_use,primary_location,secondary_storage
+Microscopes,9,5,4,Lab-B-Bench3,Lab-B-Cabinet2
+Scales,6,4,2,Lab-A-Cabinet1,Lab-A-Safe
+Test-Tubes,12,9,3,Lab-C-Shelf2,Lab-C-Cart1
+Centrifuges,7,4,3,Lab-D-Unit1,Lab-D-Unit2
+Spectrometers,6,3,3,Lab-E-Bench2,Lab-E-Locker
+Hotplates,7,5,2,Lab-C-Shelf1,Lab-C-Closet
+Safety Gear,15,10,5,Lab-F-Hook4,Lab-F-Bin1
+Glassware,20,17,3,Lab-A-Cabinet2,Lab-A-Shelf3
+Measuring Devices,10,6,4,Lab-G-Drawer3,Lab-G-Case2
+Kits,15,10,5,Lab-H-Fridge1,Lab-H-Cabinet4

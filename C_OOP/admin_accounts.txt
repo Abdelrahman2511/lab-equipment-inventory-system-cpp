@@ -1,0 +1,6 @@
+id_number,username,password
+AD1001,admin1,$AdM1n#Secure!2023
+AD1002,admin2,7Admin@XyZ*456
+AD1003,admin3,P@ssw0rd!Admin99
+AD1004,admin4,Secure!Adm1n2023#
+AD1005,admin5,Adm!n@SuperSafe789
